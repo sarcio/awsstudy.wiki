@@ -14,3 +14,7 @@
    - [Elastic Service 생성](http://sarc.io/index.php/aws/610)
    - [Glacier](http://sarc.io/index.php/aws/612)
    - [RDS로 MariaDB 생성](http://sarc.io/index.php/aws/525)
+
+4. 아키텍처
+   - [Auto Scaling (1)](http://sarc.io/index.php/aws/545)
+   - [Auto Scaling (2)](http://sarc.io/index.php/aws/557)
