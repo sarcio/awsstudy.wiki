@@ -1,1 +1,1 @@
-AWS는 EC2, RDS등 다양한 서비스를 제공하는데 자세한 것은 http://sarc.io/index.php/aws/390 을 읽어보자.
+AWS는 EC2, RDS등 다양한 서비스를 제공하는데 자세한 것은 [여기](http://sarc.io/index.php/aws/390)를 읽어보자.
