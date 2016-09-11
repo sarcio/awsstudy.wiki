@@ -17,6 +17,8 @@
    - [VPC and Web Application](http://sarc.io/index.php/aws/447)
 
 ## 4. 개별 서비스에 대한 상세 및 활용
+   - [CloudFormation, CodeDeploy를 활용한 프로비저닝 관리](http://sarc.io/index.php/aws/564)
+   - [CloudWatch를 이용하여 EC2 인스턴스 모니터링](http://sarc.io/index.php/aws/567)
    - [EC2 Container](http://sarc.io/index.php/aws/603)
    - [EC2 기반의 PHP-MySQL](http://sarc.io/index.php/aws/503)
    - [EC2에 Apache HTTP Server 설치](http://sarc.io/index.php/aws/531)
@@ -24,11 +26,15 @@
    - [EC2에 Linux 설치](http://sarc.io/index.php/aws/517)
    - [EC2에 Tomcat 설치](http://sarc.io/index.php/aws/520)
    - [Elastic Beanstalk](http://sarc.io/index.php/aws/555)
-   - [Elasticsearch 환경 설정 및 웹브라우저에서 실행](http://sarc.io/index.php/aws/561)
+   - [Elasticsearch Index 생성 및 Document 조회](http://sarc.io/index.php/aws/565)
    - [Elasticsearch Service 생성](http://sarc.io/index.php/aws/610)
+   - [Elasticsearch 설치와 플러그인을 통한 관리](http://sarc.io/index.php/aws/572)
+   - [Elasticsearch 환경 설정 및 웹브라우저에서 실행](http://sarc.io/index.php/aws/561)
    - [ELK](http://sarc.io/index.php/aws/544)
    - [ELK LogStash 파일관리 기법](http://sarc.io/index.php/aws/563)
    - [Glacier](http://sarc.io/index.php/aws/612)
+   - [Lambda](http://sarc.io/index.php/aws/566)
+   - [Lambda를 이용해서 Hello World 출력하기](http://sarc.io/index.php/aws/570)
    - [RDS로 MariaDB 생성](http://sarc.io/index.php/aws/525)
    - [S3](http://sarc.io/index.php/aws/454)
 
