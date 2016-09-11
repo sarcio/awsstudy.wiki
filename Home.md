@@ -27,6 +27,7 @@
    - [Elasticsearch 환경 설정 및 웹브라우저에서 실행](http://sarc.io/index.php/aws/561)
    - [Elasticsearch Service 생성](http://sarc.io/index.php/aws/610)
    - [ELK](http://sarc.io/index.php/aws/544)
+   - [ELK LogStash 파일관리 기법](http://sarc.io/index.php/aws/563)
    - [Glacier](http://sarc.io/index.php/aws/612)
    - [RDS로 MariaDB 생성](http://sarc.io/index.php/aws/525)
    - [S3](http://sarc.io/index.php/aws/454)
