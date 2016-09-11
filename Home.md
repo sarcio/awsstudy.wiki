@@ -15,6 +15,9 @@
    - [Security and Compliance](http://sarc.io/index.php/aws/421)
    - [TensorFlow](http://sarc.io/index.php/aws/556)
    - [VPC and Web Application](http://sarc.io/index.php/aws/447)
+   - [부하 테스트](http://sarc.io/index.php/aws/609)
+   - [참조 아키텍처 - Web Application Hosting](http://sarc.io/index.php/aws/601)
+   - [피해야 할 5가지 실수](http://sarc.io/index.php/aws/596)
 
 ## 4. 개별 서비스에 대한 상세 및 활용
    - [CloudFormation, CodeDeploy를 활용한 프로비저닝 관리](http://sarc.io/index.php/aws/564)
@@ -30,10 +33,12 @@
    - [Elasticsearch Index 생성 및 Document 조회](http://sarc.io/index.php/aws/565)
    - [Elsticsearch Logstash](http://sarc.io/index.php/aws/588)
    - [Elasticsearch Service 생성](http://sarc.io/index.php/aws/610)
-   - [Elasticsearch 검색](http://sarc.io/index.php/aws/574)
+   - [Elasticsearch 검색 (1)](http://sarc.io/index.php/aws/574)
+   - [Elasticsearch 검색 (2)](http://sarc.io/index.php/aws/598)
    - [Elasticsearch 설치와 플러그인을 통한 관리](http://sarc.io/index.php/aws/572)
    - [Elasticsearch 환경 설정 및 웹브라우저에서 실행](http://sarc.io/index.php/aws/561)
    - [ELK](http://sarc.io/index.php/aws/544)
+   - [ELK와 Beats를 이용한 인프라 모니터링](http://sarc.io/index.php/aws/595)
    - [ELK Linux 서비스 등록 관리](http://sarc.io/index.php/aws/583)
    - [ELK LogStash 파일관리 기법](http://sarc.io/index.php/aws/563)
    - [Glacier](http://sarc.io/index.php/aws/612)
@@ -41,8 +46,12 @@
    - [Lambda를 이용해서 Hello World 출력하기](http://sarc.io/index.php/aws/570)
    - [RDS로 MariaDB 생성](http://sarc.io/index.php/aws/525)
    - [S3](http://sarc.io/index.php/aws/454)
-   - [VPC 마법사를 이용한 VPC 생성)[http://sarc.io/index.php/aws/576)
+   - [VPC 마법사를 이용한 VPC 생성](http://sarc.io/index.php/aws/576)
    - [VPC 보안 그룹 만들기](http://sarc.io/index.php/aws/589)
 
 ## 5. 행사
    - [AWS Cloud 2016 Seoul](http://sarc.io/index.php/aws/354)
+
+## 6. 자격
+   - [Amazon Web Services General Knowledge Series (1)](http://sarc.io/index.php/aws/594)
+   - [몰라도 되는 다섯가지](http://sarc.io/index.php/aws/604)
