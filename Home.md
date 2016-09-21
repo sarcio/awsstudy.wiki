@@ -24,6 +24,7 @@
    - [CloudWatch를 이용하여 EC2 인스턴스 모니터링](http://sarc.io/index.php/aws/567)
    - [CloudWatch를 이용하여 실시간 Billing Alarm 받기](http://sarc.io/index.php/aws/587)
    - [EC2 Container](http://sarc.io/index.php/aws/603)
+   - [EC2 Container Registry](http://sarc.io/index.php/aws/614)
    - [EC2 기반의 PHP-MySQL](http://sarc.io/index.php/aws/503)
    - [EC2에 Apache HTTP Server 설치](http://sarc.io/index.php/aws/531)
    - [EC2에 ElasticSearch 설치](http://sarc.io/index.php/aws/547)
