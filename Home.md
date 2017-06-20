@@ -22,8 +22,10 @@
 ## 4. 개별 서비스에 대한 상세 및 활용
 ### 4-1. CloudFormation
    - [CloudFormation, CodeDeploy를 활용한 프로비저닝 관리](http://sarc.io/index.php/aws/564)
+### 4-2. CloudWatch
    - [CloudWatch를 이용하여 EC2 인스턴스 모니터링](http://sarc.io/index.php/aws/567)
    - [CloudWatch를 이용하여 실시간 Billing Alarm 받기](http://sarc.io/index.php/aws/587)
+### 4-3. EC2
    - [EC2 Container](http://sarc.io/index.php/aws/603)
    - [EC2 Container Registry](http://sarc.io/index.php/aws/614)
    - [EC2 기반의 PHP-MySQL](http://sarc.io/index.php/aws/503)
@@ -31,7 +33,9 @@
    - [EC2에 ElasticSearch 설치](http://sarc.io/index.php/aws/547)
    - [EC2에 Linux 설치](http://sarc.io/index.php/aws/517)
    - [EC2에 Tomcat 설치](http://sarc.io/index.php/aws/520)
+### 4-4. Elastic Beanstalk
    - [Elastic Beanstalk](http://sarc.io/index.php/aws/555)
+### 4-5. Elsticsearch
    - [Elasticsearch Index 생성 및 Document 조회](http://sarc.io/index.php/aws/565)
    - [Elsticsearch Logstash](http://sarc.io/index.php/aws/588)
    - [Elasticsearch Service 생성](http://sarc.io/index.php/aws/610)
