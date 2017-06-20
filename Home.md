@@ -9,6 +9,7 @@
    - [Architecting in the Cloud](http://sarc.io/index.php/aws/421)
    - [Auto Scaling (1)](http://sarc.io/index.php/aws/545)
    - [Auto Scaling (2)](http://sarc.io/index.php/aws/557)
+   - [CLI](http://sarc.io/index.php/aws/752)
    - [Data Storage Scaling](http://sarc.io/index.php/aws/540)
    - [Datastore, Application Service, Designing of Cost](http://sarc.io/index.php/aws/548)
    - [Elasticity, Scalability, and Bootstrapping](http://sarc.io/index.php/aws/533)
@@ -57,6 +58,7 @@
    - [RDS로 MariaDB 생성](http://sarc.io/index.php/aws/525)
 ### 4-10. S3
    - [S3](http://sarc.io/index.php/aws/454)
+   - [Linux에서 CLI를 이용하여 S3에 억세스하는 방법](http://sarc.io/index.php/aws/754)
 ### 4-11. VPC
    - [VPC 마법사를 이용한 VPC 생성](http://sarc.io/index.php/aws/576)
    - [VPC 보안 그룹 만들기](http://sarc.io/index.php/aws/589)
