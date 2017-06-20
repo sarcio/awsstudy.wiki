@@ -43,15 +43,21 @@
    - [Elasticsearch 검색 (2)](http://sarc.io/index.php/aws/598)
    - [Elasticsearch 설치와 플러그인을 통한 관리](http://sarc.io/index.php/aws/572)
    - [Elasticsearch 환경 설정 및 웹브라우저에서 실행](http://sarc.io/index.php/aws/561)
+### 4-6. ELK
    - [ELK](http://sarc.io/index.php/aws/544)
    - [ELK와 Beats를 이용한 인프라 모니터링](http://sarc.io/index.php/aws/595)
    - [ELK Linux 서비스 등록 관리](http://sarc.io/index.php/aws/583)
    - [ELK LogStash 파일관리 기법](http://sarc.io/index.php/aws/563)
+### 4-7. Glacier
    - [Glacier](http://sarc.io/index.php/aws/612)
+### 4-8. Lambda
    - [Lambda](http://sarc.io/index.php/aws/566)
    - [Lambda를 이용해서 Hello World 출력하기](http://sarc.io/index.php/aws/570)
+### 4-9. RDS
    - [RDS로 MariaDB 생성](http://sarc.io/index.php/aws/525)
+### 4-10. S3
    - [S3](http://sarc.io/index.php/aws/454)
+### 4-11. VPC
    - [VPC 마법사를 이용한 VPC 생성](http://sarc.io/index.php/aws/576)
    - [VPC 보안 그룹 만들기](http://sarc.io/index.php/aws/589)
 
