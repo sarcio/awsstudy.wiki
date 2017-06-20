@@ -20,7 +20,7 @@
    - [피해야 할 5가지 실수](http://sarc.io/index.php/aws/596)
 
 ## 4. 개별 서비스에 대한 상세 및 활용
-## 4-1. CloudFormation
+### 4-1. CloudFormation
    - [CloudFormation, CodeDeploy를 활용한 프로비저닝 관리](http://sarc.io/index.php/aws/564)
    - [CloudWatch를 이용하여 EC2 인스턴스 모니터링](http://sarc.io/index.php/aws/567)
    - [CloudWatch를 이용하여 실시간 Billing Alarm 받기](http://sarc.io/index.php/aws/587)
