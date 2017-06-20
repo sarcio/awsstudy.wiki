@@ -18,6 +18,7 @@
    - [TensorFlow](http://sarc.io/index.php/aws/556)
    - [VPC and Web Application](http://sarc.io/index.php/aws/447)
    - [부하 테스트](http://sarc.io/index.php/aws/609)
+   - [사례 중심](http://sarc.io/index.php/aws/712)
    - [참조 아키텍처 - Web Application Hosting](http://sarc.io/index.php/aws/601)
    - [피해야 할 5가지 실수](http://sarc.io/index.php/aws/596)
 
@@ -27,6 +28,7 @@
 ### 4-2. CloudWatch
    - [CloudWatch를 이용하여 EC2 인스턴스 모니터링](http://sarc.io/index.php/aws/567)
    - [CloudWatch를 이용하여 실시간 Billing Alarm 받기](http://sarc.io/index.php/aws/587)
+   - [CloudWatch 추가기능](http://sarc.io/index.php/aws/692)
 ### 4-3. EC2
    - [EC2 Container](http://sarc.io/index.php/aws/603)
    - [EC2 Container Registry](http://sarc.io/index.php/aws/614)
