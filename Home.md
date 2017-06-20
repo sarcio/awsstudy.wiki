@@ -7,9 +7,10 @@
 
 ## 3. 이론
    - [Architecting in the Cloud](http://sarc.io/index.php/aws/421)
+   - [Architect : Hybrid Architect](http://sarc.io/index.php/aws/721)
    - [Auto Scaling (1)](http://sarc.io/index.php/aws/545)
    - [Auto Scaling (2)](http://sarc.io/index.php/aws/557)
-   - [CLI](http://sarc.io/index.php/aws/752)
+   - [Installing the AWS Command Line Interface on OS X](http://sarc.io/index.php/aws/752)
    - [Data Storage Scaling](http://sarc.io/index.php/aws/540)
    - [Datastore, Application Service, Designing of Cost](http://sarc.io/index.php/aws/548)
    - [Elasticity, Scalability, and Bootstrapping](http://sarc.io/index.php/aws/533)
@@ -39,6 +40,7 @@
 ### 4-5. Elsticsearch
    - [Elasticsearch Index 생성 및 Document 조회](http://sarc.io/index.php/aws/565)
    - [Elsticsearch Logstash](http://sarc.io/index.php/aws/588)
+   - [Elastic MapReduce](http://sarc.io/index.php/aws/743)
    - [Elasticsearch Service 생성](http://sarc.io/index.php/aws/610)
    - [Elasticsearch 검색 (1)](http://sarc.io/index.php/aws/574)
    - [Elasticsearch 검색 (2)](http://sarc.io/index.php/aws/598)
