@@ -58,7 +58,7 @@
 ### 4-8. Lambda
    - [Lambda](http://sarc.io/index.php/aws/566)
    - [Lambda를 이용해서 Hello World 출력하기](http://sarc.io/index.php/aws/570)
-
+   - [Lambda의 s3-get-object를 통해 S3 모니터링하기](http://www.sarc.io/index.php/aws/768)
 ### 4-9. RDS
    - [RDS로 MariaDB 생성](http://sarc.io/index.php/aws/525)
 ### 4-10. S3
