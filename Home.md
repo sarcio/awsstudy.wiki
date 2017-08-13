@@ -58,6 +58,7 @@
 ### 4-8. Lambda
    - [Lambda](http://sarc.io/index.php/aws/566)
    - [Lambda를 이용해서 Hello World 출력하기](http://sarc.io/index.php/aws/570)
+
 ### 4-9. RDS
    - [RDS로 MariaDB 생성](http://sarc.io/index.php/aws/525)
 ### 4-10. S3
@@ -66,7 +67,9 @@
 ### 4-11. VPC
    - [VPC 마법사를 이용한 VPC 생성](http://sarc.io/index.php/aws/576)
    - [VPC 보안 그룹 만들기](http://sarc.io/index.php/aws/589)
-
+   - [Lambda의 s3-get-object를 통해 S3 모니터링하기](http://www.sarc.io/index.php/aws/768)
+   - [AWS Lambda(람다) 서비스를 이용하여 EC2 Instance 정보 획득](http://www.sarc.io/index.php/aws/775)
+   - [AWS Lambda(람다)에 Zip 형식의 Python(파이썬) 프로그램 배포하기](http://www.sarc.io/index.php/aws/805)
 ## 5. 행사
    - [AWS Cloud 2016 Seoul](http://sarc.io/index.php/aws/354)
 
