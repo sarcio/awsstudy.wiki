@@ -1,16 +1,17 @@
 ## 1. 개요
    
-우선 [왜 AWS를 사용해야 하는지](https://sarc.io/index.php/aws/602){:target="_blank"}. 알아보자. [생소한 용어들도](https://sarc.io/index.php/aws/539){:target="_blank"} 익혀둘 필요가 있다.
+우선 [왜 AWS를 사용해야 하는지](https://sarc.io/index.php/aws/602) 알아보자. [생소한 용어들도](https://sarc.io/index.php/aws/539) 익혀둘 필요가 있다.
 
 ## 2. [AWS 서비스 종류](https://sarc.io/index.php/aws/390)
 
-우선 [Database 서비스](https://sarc.io/index.php/aws/597){:target="_blank"}의 종류에 대해 알아보자.
+우선 [Database 서비스](https://sarc.io/index.php/aws/597)의 종류에 대해 알아보자.
 
 ## 3. 이론
-   - [Architecting in the Cloud](https://sarc.io/index.php/aws/421)
-   - [Architect : Hybrid Architect](https://sarc.io/index.php/aws/721)
-   - [Auto Scaling (1)](https://sarc.io/index.php/aws/545)
-   - [Auto Scaling (2)](https://sarc.io/index.php/aws/557)
+
+[클라우드 상에서의 아키텍트](https://sarc.io/index.php/aws/421)에 대해서 알아보자. [하이브리드 아키텍트](https://sarc.io/index.php/aws/721)도 알아두면 좋다.
+
+AWS에 대해 잘 몰라도 [Auto](https://sarc.io/index.php/aws/545) [Scaling](https://sarc.io/index.php/aws/557)에 대해서는 한번씩은 들어봤을 것이다.
+
    - [Installing the AWS Command Line Interface on OS X](https://sarc.io/index.php/aws/752)
    - [Data Storage Scaling](https://sarc.io/index.php/aws/540)
    - [Datastore, Application Service, Designing of Cost](https://sarc.io/index.php/aws/548)
