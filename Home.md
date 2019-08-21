@@ -1,9 +1,10 @@
 ## 1. 개요
    
-우선 [왜 AWS를 사용해야 하는지](https://sarc.io/index.php/aws/602) 알아보자. [생소한 용어들도](https://sarc.io/index.php/aws/539) 익혀둘 필요가 있다.
+우선 [왜 AWS를 사용해야 하는지](https://sarc.io/index.php/aws/602){:target="_blank"} 알아보자. [생소한 용어들도](https://sarc.io/index.php/aws/539){:target="_blank"} 익혀둘 필요가 있다.
 
 ## 2. [AWS 서비스 종류](https://sarc.io/index.php/aws/390)
-   - [Database 서비스](https://sarc.io/index.php/aws/597)
+
+우선 [Database 서비스](https://sarc.io/index.php/aws/597){:target="_blank"}의 종류에 대해 알아보자.
 
 ## 3. 이론
    - [Architecting in the Cloud](https://sarc.io/index.php/aws/421)
